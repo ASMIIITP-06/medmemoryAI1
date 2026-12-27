@@ -1,0 +1,10 @@
+{
+  "name": "medmemory-ai",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MedMemory AI: neon frontend + serverless AI backend (Gemini, JWT, optional PostgreSQL)",
+  "main": "handler.js",
+  "scripts": { "start": "node local-server.js", "test": "node selftest.js" },
+  "engines": { "node": "22.x" },
+  "dependencies": { "pg": "^8.13.0", "qrcode-svg": "^1.1.0" }
+}
