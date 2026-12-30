@@ -1,7 +1,7 @@
 {
   "version": 2,
   "builds": [
-    { "src": "handler.js", "use": "@vercel/node" },
+    { "src": "index.py", "use": "@vercel/python" },
     { "src": "index.html", "use": "@vercel/static" },
     { "src": "site-app.js", "use": "@vercel/static" },
     { "src": "site-style.css", "use": "@vercel/static" },
@@ -9,7 +9,7 @@
     { "src": "conflict-guard.js", "use": "@vercel/static" }
   ],
   "routes": [
-    { "src": "/api/(.*)", "dest": "/handler.js" },
+    { "src": "/api/(.*)", "dest": "/index.py" },
     { "handle": "filesystem" }
   ]
 }
